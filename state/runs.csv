@@ -1548,3 +1548,4 @@ run_at_utc,status,data_source,last_bar_utc,bars_processed,events_emitted,open_po
 2026-12-01T05:01:39.707078+00:00,ok,"binance_spot_mirror,gate_io_perp",2026-12-01T00:00:00+00:00,0,0,,nothing_to_send,snap-v2-fwd-1.4.0,46556867678,e3b468b4,ok,
 2026-12-01T06:02:33.324157+00:00,ok,"binance_spot_mirror,gate_io_perp",2026-12-01T00:00:00+00:00,0,0,,nothing_to_send,snap-v2-fwd-1.4.0,46556867678,e3b468b4,ok,
 2026-12-01T07:03:27.136993+00:00,ok,"binance_spot_mirror,gate_io_perp",2026-12-01T00:00:00+00:00,0,0,,nothing_to_send,snap-v2-fwd-1.4.0,46556867678,e3b468b4,ok,
+2026-12-01T08:00:46.064532+00:00,ok,"binance_spot_mirror,gate_io_perp",2026-12-01T04:00:00+00:00,6,0,,nothing_to_send,snap-v2-fwd-1.4.0,46595308660,621924ae,ok,
